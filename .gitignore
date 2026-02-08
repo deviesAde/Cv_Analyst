@@ -1,0 +1,22 @@
+# Environment variables
+.env
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+.venv/
+
+# Docker models cache
+model_cache/
+
+# Data and Uploads
+data/
+uploads/
+static/
+
+# IDEs
+.vscode/
+.idea/
+*.swp

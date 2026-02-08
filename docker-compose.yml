@@ -1,0 +1,18 @@
+services:
+  backend:
+    build: .
+    container_name: cv_analyst_backend
+    ports:
+      - "8000:8000"
+    volumes:
+      - ./uploads:/app/uploads
+      - ./static:/app/static
+    env_file:
+      - .env
+    environment:
+      - ENV=production
+    restart: unless-stopped
+
+networks:
+  default:
+    name: cv_analyst_network
